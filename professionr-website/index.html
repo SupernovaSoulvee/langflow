@@ -4,306 +4,246 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Professionr — An Online Magazine for Business Owners &amp; Professionals</title>
-<meta name="description" content="Professionr is an online magazine and journal publisher for business owners and professionals who have carved a niche for themselves into greatness.">
+<meta name="description" content="Professionr publishes journals and stories about business owners and professionals who have carved a niche for themselves into greatness.">
 <link rel="icon" href="assets/logomark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- ============ HEADER ============ -->
-<header class="site-header" id="top">
-  <div class="container nav">
-    <a href="#top" class="brand" aria-label="Professionr home">
-      <img src="assets/logo-light.svg" alt="Professionr — An online magazine for business owners &amp; professionals" class="brand-logo">
-    </a>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav-links" aria-label="Main">
-      <a href="#issues">Journals</a>
-      <a href="#stories">Stories</a>
-      <a href="#categories">Topics</a>
-      <a href="#about">About</a>
-      <a href="#feature">Get Featured</a>
-      <a href="#subscribe" class="btn btn-red btn-sm">Subscribe</a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a href="#top" class="brand"><img src="assets/logo-light.svg" alt="Professionr — an online magazine for business owners &amp; professionals"></a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#journals">Journals</a>
+      <a href="#inside">Stories</a>
+      <a href="#mark">About</a>
+      <a href="#feature">Get featured</a>
+      <a href="#subscribe" class="btn btn-red">Subscribe</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-<!-- ============ HERO ============ -->
+<!-- Hero: headline, then the mark; its pathway runs down into the journals -->
 <section class="hero">
-  <div class="hero-shapes" aria-hidden="true">
-    <span class="tri tri-left"></span>
-    <span class="tri tri-right"></span>
-    <span class="tri tri-path-l"></span>
-    <span class="tri tri-path-r"></span>
+  <div class="wrap hero-in">
+    <h1>Your pathway to stardom.</h1>
+    <p class="lead">Journals and stories about the business owners and professionals who carved out a niche and made it count.</p>
+    <div class="actions">
+      <a href="#journals" class="btn btn-white">Read Volume 5</a>
+      <a href="#feature" class="btn btn-line">Tell us your story</a>
+    </div>
   </div>
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow light">The adventure begins.</p>
-      <h1>Your pathway<br>to <em>stardom</em>.</h1>
-      <p class="lead">Professionr publishes journals and stories for business owners and professionals who have carved a niche for themselves into greatness.</p>
-      <div class="hero-actions">
-        <a href="#issues" class="btn btn-white">Read the latest issue</a>
-        <a href="#feature" class="btn btn-ghost">Get featured</a>
-      </div>
-    </div>
-    <div class="hero-cover">
-      <article class="cover cover-hero">
-        <div class="cover-top">
-          <img src="assets/logo-light.svg" alt="" class="cover-logo">
-          <span class="cover-issue">Vol. 05 · Winter 2026</span>
-        </div>
-        <div class="cover-mark" aria-hidden="true"><img src="assets/logomark.svg" alt=""></div>
-        <h3 class="cover-title">Business<br>Adventures</h3>
-        <p class="cover-sub">50 founders who turned a niche into a name</p>
-      </article>
-    </div>
+  <div class="mark-wrap" aria-hidden="true">
+    <svg class="mark" viewBox="103.34 94.96 100.54 95.6">
+      <path fill="#fff" d="M157.54 190.55L203.88 144.7L153.61 94.96L103.34 144.7L149.68 190.55L152.83 154.54L139.89 163.97L145.17 147.82L131.4 137.86L148.39 137.89L153.61 121.72L158.83 137.89L175.83 137.86L162.06 147.82L167.34 163.97L154.4 154.54Z"/>
+    </svg>
+    <span class="path path-hero"></span>
   </div>
 </section>
 
-<!-- ============ STATS ============ -->
-<section class="stats">
-  <div class="container stats-grid">
-    <div><strong>24+</strong><span>Journals published</span></div>
-    <div><strong>300+</strong><span>Professionals featured</span></div>
-    <div><strong>40k</strong><span>Monthly readers</span></div>
-    <div><strong>18</strong><span>Industries covered</span></div>
+<!-- Journals: the pathway becomes a timeline of volumes -->
+<section class="journals" id="journals">
+  <span class="path path-spine" aria-hidden="true"></span>
+  <div class="wrap">
+    <h2 class="center">Every volume, in order</h2>
+    <p class="center sub">A new journal each season. Start with the latest or go back to where it began.</p>
+
+    <ol class="timeline" reversed>
+      <li class="vol vol-now">
+        <div class="cover c-dark">
+          <img src="assets/logo-dark.svg" alt="" class="c-logo">
+          <span class="c-diamond"></span>
+          <h3 class="c-title">Business Adventures</h3>
+          <p class="c-line">Founders who built from zero</p>
+        </div>
+        <div class="vol-text">
+          <p class="when">Volume 5, Winter 2026 <span class="new">New</span></p>
+          <h3>Business Adventures</h3>
+          <p>Fifty founders on the risks, pivots and late nights behind their breakthroughs — and what they would do differently.</p>
+          <a href="#inside" class="btn btn-red">Read Volume 5</a>
+        </div>
+      </li>
+      <li class="vol">
+        <div class="cover c-red">
+          <img src="assets/logo-dark.svg" alt="" class="c-logo">
+          <span class="c-diamond"></span>
+          <h3 class="c-title">The Niche Makers</h3>
+          <p class="c-line">Owning a market of one</p>
+        </div>
+        <div class="vol-text">
+          <p class="when">Volume 4, Autumn 2026</p>
+          <h3>The Niche Makers</h3>
+          <p>Specialists in law, health and tech who built practices nobody else could copy.</p>
+          <a href="#subscribe" class="text-link">Read Volume 4</a>
+        </div>
+      </li>
+      <li class="vol">
+        <div class="cover c-white">
+          <img src="assets/logo-light.svg" alt="" class="c-logo">
+          <span class="c-diamond"></span>
+          <h3 class="c-title">Leading with Purpose</h3>
+          <p class="c-line">Women shaping enterprise</p>
+        </div>
+        <div class="vol-text">
+          <p class="when">Volume 3, Summer 2026</p>
+          <h3>Leading with Purpose</h3>
+          <p>Women leaders on building teams, brands and legacies that last.</p>
+          <a href="#subscribe" class="text-link">Read Volume 3</a>
+        </div>
+      </li>
+      <li class="vol">
+        <div class="cover c-pink">
+          <img src="assets/logo-light.svg" alt="" class="c-logo">
+          <span class="c-diamond"></span>
+          <h3 class="c-title">First Hires</h3>
+          <p class="c-line">Growing past a team of one</p>
+        </div>
+        <div class="vol-text">
+          <p class="when">Volume 2, Spring 2026</p>
+          <h3>First Hires</h3>
+          <p>How small businesses found, kept and grew their first people.</p>
+          <a href="#subscribe" class="text-link">Read Volume 2</a>
+        </div>
+      </li>
+    </ol>
+    <p class="sample">Covers, titles and stories shown are samples.</p>
   </div>
 </section>
 
-<!-- ============ ISSUES ============ -->
-<section class="section" id="issues">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Our journals</p>
-        <h2>Latest issues</h2>
-      </div>
-      <a href="#subscribe" class="link-arrow">See all issues →</a>
+<!-- Inside: magazine contents page -->
+<section class="inside" id="inside">
+  <div class="wrap">
+    <div class="inside-head">
+      <h2>Inside Volume 5</h2>
+      <p class="topics">Browse by topic:
+        <a href="#inside">Entrepreneurship</a>, <a href="#inside">Leadership</a>, <a href="#inside">Finance</a>, <a href="#inside">Marketing</a>, <a href="#inside">Careers</a>, <a href="#inside">Technology</a>, <a href="#inside">Women in business</a>, <a href="#inside">Profiles</a>
+      </p>
     </div>
 
-    <div class="issues-grid">
-      <article class="issue">
-        <div class="cover cover-red">
-          <div class="cover-top"><img src="assets/logo-dark.svg" alt="" class="cover-logo"><span class="cover-issue">Vol. 05</span></div>
-          <h3 class="cover-title">Business<br>Adventures</h3>
-          <p class="cover-sub">Founders who built from zero</p>
-        </div>
-        <div class="issue-meta">
-          <span class="tag">Winter 2026</span>
-          <h4>Business Adventures</h4>
-          <p>Fifty founders share the risks, pivots and late nights behind their breakthroughs.</p>
-          <a href="#subscribe" class="link-arrow">Read issue →</a>
-        </div>
+    <div class="contents">
+      <article class="lead-story">
+        <p class="topic">Cover story</p>
+        <h3>From a market stall to a national brand: the five-year climb</h3>
+        <p>A founder on pricing, patience, and the one decision that changed everything.</p>
+        <p class="meta">Page 12 &nbsp;|&nbsp; 8 min read</p>
       </article>
-
-      <article class="issue">
-        <div class="cover cover-dark">
-          <div class="cover-top"><img src="assets/logo-dark.svg" alt="" class="cover-logo"><span class="cover-issue">Vol. 04</span></div>
-          <h3 class="cover-title">The Niche<br>Makers</h3>
-          <p class="cover-sub">Owning a market of one</p>
-        </div>
-        <div class="issue-meta">
-          <span class="tag">Autumn 2026</span>
-          <h4>The Niche Makers</h4>
-          <p>How specialists in law, health and tech built practices nobody else could copy.</p>
-          <a href="#subscribe" class="link-arrow">Read issue →</a>
-        </div>
-      </article>
-
-      <article class="issue">
-        <div class="cover cover-white">
-          <div class="cover-top"><img src="assets/logo-light.svg" alt="" class="cover-logo"><span class="cover-issue">Vol. 03</span></div>
-          <h3 class="cover-title">Leading<br>with Purpose</h3>
-          <p class="cover-sub">Women shaping enterprise</p>
-        </div>
-        <div class="issue-meta">
-          <span class="tag">Summer 2026</span>
-          <h4>Leading with Purpose</h4>
-          <p>Conversations with women leaders on building teams, brands and lasting legacies.</p>
-          <a href="#subscribe" class="link-arrow">Read issue →</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ STORIES ============ -->
-<section class="section section-alt" id="stories">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <p class="eyebrow">Featured stories</p>
-        <h2>From the magazine</h2>
-      </div>
-      <a href="#subscribe" class="link-arrow">All stories →</a>
-    </div>
-
-    <div class="stories-grid">
-      <article class="story story-lead">
-        <div class="story-img img-red"><span class="star-badge" aria-hidden="true"></span></div>
-        <div class="story-body">
-          <span class="tag">Cover Story</span>
-          <h3>From a market stall to a national brand: the five-year climb</h3>
-          <p>A founder on pricing, patience, and the single decision that changed everything.</p>
-          <span class="byline">8 min read</span>
-        </div>
-      </article>
-      <article class="story">
-        <div class="story-img img-dark"></div>
-        <div class="story-body">
-          <span class="tag">Leadership</span>
-          <h3>Hiring your first ten: what nobody tells you</h3>
-          <span class="byline">5 min read</span>
-        </div>
-      </article>
-      <article class="story">
-        <div class="story-img img-soft"></div>
-        <div class="story-body">
-          <span class="tag">Finance</span>
-          <h3>Cash flow habits of resilient small businesses</h3>
-          <span class="byline">6 min read</span>
-        </div>
-      </article>
-      <article class="story">
-        <div class="story-img img-dark"></div>
-        <div class="story-body">
-          <span class="tag">Personal Brand</span>
-          <h3>Becoming the go-to expert in your field</h3>
-          <span class="byline">4 min read</span>
-        </div>
-      </article>
-      <article class="story">
-        <div class="story-img img-red"></div>
-        <div class="story-body">
-          <span class="tag">Growth</span>
-          <h3>Why the best professionals say “no” more often</h3>
-          <span class="byline">5 min read</span>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CATEGORIES ============ -->
-<section class="section" id="categories">
-  <div class="container">
-    <p class="eyebrow center">Explore</p>
-    <h2 class="center">Topics we cover</h2>
-    <div class="cat-grid">
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Entrepreneurship</a>
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Leadership</a>
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Finance &amp; Investing</a>
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Marketing</a>
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Careers</a>
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Technology</a>
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Women in Business</a>
-      <a href="#stories" class="cat"><span class="cat-icon">◆</span>Profiles</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ABOUT / BRAND STORY ============ -->
-<section class="about" id="about">
-  <div class="container about-grid">
-    <div class="about-mark">
-      <img src="assets/logomark-on-dark.svg" alt="The Professionr icon: a star above a pathway">
-      <div class="callout callout-star"><span></span>Stardom</div>
-      <div class="callout callout-path"><span></span>Pathway</div>
-    </div>
-    <div class="about-copy">
-      <p class="eyebrow light">Who we are</p>
-      <h2>A pathway to stardom.</h2>
-      <p>Our icon says it all: a star rising from a pathway. Professionr exists to celebrate the journey — the business owners and professionals who have carved a niche for themselves into greatness, and the ones who are on their way.</p>
-      <p>Through our journals, digital magazine and features, we tell the stories behind the success, share practical insight, and put deserving professionals in the spotlight.</p>
-      <ul class="checks">
-        <li>Quarterly print &amp; digital journals</li>
-        <li>In-depth profiles and interviews</li>
-        <li>Practical guides for growing a business</li>
+      <ul class="story-list">
+        <li><span class="pg">24</span><div><p class="topic">Leadership</p><h4>Hiring your first ten: what nobody tells you</h4><p class="meta">5 min read</p></div></li>
+        <li><span class="pg">31</span><div><p class="topic">Finance</p><h4>Cash-flow habits of resilient small businesses</h4><p class="meta">6 min read</p></div></li>
+        <li><span class="pg">38</span><div><p class="topic">Personal brand</p><h4>Becoming the go-to expert in your field</h4><p class="meta">4 min read</p></div></li>
+        <li><span class="pg">45</span><div><p class="topic">Growth</p><h4>Why the best professionals say no more often</h4><p class="meta">5 min read</p></div></li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ============ GET FEATURED ============ -->
-<section class="section" id="feature">
-  <div class="container feature-grid">
-    <div>
-      <p class="eyebrow">Get featured</p>
-      <h2>Tell us your story.</h2>
-      <p class="muted">Have you built something worth talking about? We feature business owners and professionals in every issue. Share a few details and our editorial team will be in touch.</p>
-      <div class="steps">
-        <div class="step"><b>01</b><span>Submit your story</span></div>
-        <div class="step"><b>02</b><span>Editorial interview</span></div>
-        <div class="step"><b>03</b><span>Published &amp; promoted</span></div>
-      </div>
+<!-- The mark explained, as in the brand guide -->
+<section class="about" id="mark">
+  <div class="wrap about-in">
+    <figure class="diagram">
+      <img src="assets/logomark-on-dark.svg" alt="The Professionr icon: a white star above a white pathway, inside a red diamond">
+      <figcaption>
+        <span class="lbl lbl-star">Stardom</span>
+        <span class="lbl lbl-path">Pathway</span>
+      </figcaption>
+    </figure>
+    <div class="about-text">
+      <h2>Why a star on a path</h2>
+      <p>Our icon is a star rising from a pathway. It stands for the business owners and professionals who have carved a niche for themselves into greatness — and for the ones still on their way.</p>
+      <p>Each volume tells the stories behind that climb: the decisions, the setbacks and the practical lessons, so the next person can go further, faster.</p>
     </div>
-    <form class="form-card" onsubmit="event.preventDefault(); this.querySelector('.form-msg').hidden=false; this.reset();">
-      <label>Full name<input type="text" required placeholder="Jane Doe"></label>
-      <label>Email<input type="email" required placeholder="jane@company.com"></label>
-      <label>Business / profession<input type="text" placeholder="e.g. Founder, Doe Consulting"></label>
-      <label>Your story in a few lines<textarea rows="4" placeholder="What makes your journey unique?"></textarea></label>
-      <button type="submit" class="btn btn-red btn-block">Submit my story</button>
-      <p class="form-msg" hidden>Thank you! Our editors will be in touch soon.</p>
+  </div>
+</section>
+
+<!-- Get featured -->
+<section class="feature" id="feature">
+  <div class="wrap feature-in">
+    <div>
+      <h2>Tell us your story</h2>
+      <p class="sub">We feature business owners and professionals in every volume. Share a few lines and our editors will get in touch.</p>
+      <ol class="steps">
+        <li><strong>You send a short summary.</strong> Who you are and what you've built.</li>
+        <li><strong>We interview you.</strong> A 30-minute call with one of our editors.</li>
+        <li><strong>Your story is published.</strong> In print, online and across our channels.</li>
+      </ol>
+    </div>
+    <form class="form" id="story-form" novalidate>
+      <label for="f-name">Full name</label>
+      <input id="f-name" name="name" type="text" autocomplete="name" required>
+      <label for="f-email">Email</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required>
+      <label for="f-work">Business or profession</label>
+      <input id="f-work" name="work" type="text" placeholder="e.g. Founder, Doe Consulting">
+      <label for="f-story">Your story in a few lines</label>
+      <textarea id="f-story" name="story" rows="4" placeholder="What makes your journey worth telling?"></textarea>
+      <button type="submit" class="btn btn-red">Send my story</button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
     </form>
   </div>
 </section>
 
-<!-- ============ SUBSCRIBE ============ -->
+<!-- Subscribe -->
 <section class="subscribe" id="subscribe">
-  <div class="hero-shapes" aria-hidden="true">
-    <span class="tri tri-path-l"></span>
-    <span class="tri tri-path-r"></span>
-  </div>
-  <div class="container subscribe-inner">
-    <h2>Never miss an issue.</h2>
-    <p>Get new journals, stories and invitations straight to your inbox.</p>
-    <form class="subscribe-form" onsubmit="event.preventDefault(); this.innerHTML='<p class=&quot;thanks&quot;>You\'re on the list. Welcome to Professionr!</p>';">
-      <input type="email" required placeholder="Your email address" aria-label="Email address">
+  <div class="wrap sub-in">
+    <h2>Get each new volume first</h2>
+    <p>One email a season, when a new journal comes out.</p>
+    <form class="sub-form" id="sub-form" novalidate>
+      <label for="s-email" class="vh">Email address</label>
+      <input id="s-email" type="email" autocomplete="email" placeholder="you@company.com" required>
       <button type="submit" class="btn btn-dark">Subscribe</button>
     </form>
+    <p class="sub-msg" role="status" aria-live="polite"></p>
   </div>
 </section>
 
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer class="site-footer">
-  <div class="container footer-grid">
-    <div class="footer-brand">
-      <img src="assets/logo-dark.svg" alt="Professionr" class="footer-logo">
-      <p>The pathway to stardom for business owners and professionals.</p>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="assets/logo-dark.svg" alt="Professionr">
     </div>
-    <div>
-      <h5>Magazine</h5>
-      <a href="#issues">Journals</a><a href="#stories">Stories</a><a href="#categories">Topics</a>
-    </div>
-    <div>
-      <h5>Company</h5>
-      <a href="#about">About</a><a href="#feature">Get Featured</a><a href="#subscribe">Advertise</a>
-    </div>
-    <div>
-      <h5>Follow</h5>
-      <a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">X / Twitter</a>
-    </div>
+    <nav aria-label="Magazine"><h5>Magazine</h5><a href="#journals">Journals</a><a href="#inside">Stories</a><a href="#subscribe">Subscribe</a></nav>
+    <nav aria-label="Company"><h5>Company</h5><a href="#mark">About</a><a href="#feature">Get featured</a><a href="#subscribe">Advertise with us</a></nav>
+    <nav aria-label="Social"><h5>Follow</h5><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">X</a></nav>
   </div>
-  <div class="container footer-bottom">
-    <span>© <span id="year">2026</span> Professionr. All rights reserved.</span>
-    <a href="#top">Back to top ↑</a>
+  <div class="wrap foot-base">
+    <span>© <span id="yr">2026</span> Professionr</span>
+    <a href="#top">Back to top</a>
   </div>
 </footer>
 
 <script>
-  const t = document.querySelector('.menu-toggle'), n = document.querySelector('.nav-links');
-  t.addEventListener('click', () => { const o = n.classList.toggle('open'); t.setAttribute('aria-expanded', o); });
-  n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => n.classList.remove('open')));
-  document.getElementById('year').textContent = new Date().getFullYear();
+{
+  const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
+  menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); }));
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const valid = el => el.value.trim() && (el.type !== 'email' || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value.trim()));
+
+  const sf = document.getElementById('story-form'), sm = sf.querySelector('.form-msg');
+  sf.addEventListener('submit', e => {
+    e.preventDefault();
+    const bad = [...sf.querySelectorAll('[required]')].filter(i => !valid(i));
+    sf.querySelectorAll('input,textarea').forEach(i => i.removeAttribute('aria-invalid'));
+    if (bad.length) { bad.forEach(i => i.setAttribute('aria-invalid', 'true')); bad[0].focus(); sm.textContent = 'Add your name and a valid email so our editors can reach you.'; sm.className = 'form-msg err'; return; }
+    sm.textContent = 'Story sent. Our editors will be in touch by email.'; sm.className = 'form-msg ok'; sf.reset();
+  });
+
+  const uf = document.getElementById('sub-form'), um = document.querySelector('.sub-msg'), ue = document.getElementById('s-email');
+  uf.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!valid(ue)) { ue.setAttribute('aria-invalid', 'true'); ue.focus(); um.textContent = 'Enter an email address like you@company.com.'; return; }
+    ue.removeAttribute('aria-invalid'); um.textContent = 'Subscribed. Volume 6 will arrive in your inbox.'; uf.reset();
+  });
+}
 </script>
 </body>
 </html>
