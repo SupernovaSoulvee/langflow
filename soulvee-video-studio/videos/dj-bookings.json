@@ -1,0 +1,7 @@
+{ "brand": "dj",
+  "scenes": [
+    { "seconds": 2.8, "lines": ["Who is on", "the decks", "at your", "party?"] },
+    { "seconds": 3.0, "lines": ["Afrobeats.", "Amapiano.", "Dancehall."] },
+    { "seconds": 3.4, "lines": ["You heard", "him on", "radio."], "small": "Metro 97.7FM and Raypower 100.5FM", "show": "dial" }
+  ],
+  "cta": { "seconds": 3.4, "lines": ["Book", "DJ Soulvee"], "small": "DM @SupernovadjSoulvee", "note": "Clubs, events, guest mixes" } }

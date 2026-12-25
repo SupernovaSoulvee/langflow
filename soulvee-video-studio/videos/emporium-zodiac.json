@@ -1,0 +1,7 @@
+{ "brand": "emporium", "sign": "capricorn",
+  "scenes": [
+    { "seconds": 3.2, "lines": ["{Sign}", "season", "is here."], "small": "{dates}" },
+    { "seconds": 2.8, "lines": ["Wear your", "sign."] },
+    { "seconds": 2.8, "lines": ["Or gift it", "to one."], "small": "Printed when you order" }
+  ],
+  "cta": { "seconds": 3.4, "lines": ["Shop the", "{Sign}", "drop"], "small": "Link in bio", "note": "Soulvee's Emporium" } }

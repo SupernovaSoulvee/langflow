@@ -1,0 +1,7 @@
+{ "brand": "lagos",
+  "scenes": [
+    { "seconds": 3.4, "lines": ["What if", "Lagos could", "take you", "back?"] },
+    { "seconds": 3.0, "lines": ["History.", "Comedy.", "Drama."] },
+    { "seconds": 2.6, "lines": ["One city.", "A century", "of stories."] }
+  ],
+  "cta": { "seconds": 3.4, "lines": ["Lagos", "Time Boyz"], "small": "Coming soon", "note": "Follow so you catch episode one" } }

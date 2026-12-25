@@ -1,0 +1,8 @@
+{
+  "smc":      { "name": "Soulveetainment Media Consults", "accent": "#39F07A", "second": "#F5B82E", "motif": "inbox" },
+  "dj":       { "name": "DJ Soulvee",                     "accent": "#FF6A1F", "second": "#F5B82E", "motif": "decks" },
+  "emporium": { "name": "Soulvee's Emporium",             "accent": "#F5B82E", "second": "#9B6BFF", "motif": "zodiac" },
+  "efr":      { "name": "EFR: Every Freaking Rhythm",     "accent": "#9B6BFF", "second": "#39F07A", "motif": "equaliser" },
+  "automate": { "name": "Automate It",                    "accent": "#39F07A", "second": "#FF6A1F", "motif": "replies" },
+  "lagos":    { "name": "Lagos Time Boyz",                "accent": "#F5B82E", "second": "#FF6A1F", "motif": "danfo" }
+}

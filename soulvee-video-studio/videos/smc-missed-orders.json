@@ -1,0 +1,7 @@
+{ "brand": "smc",
+  "scenes": [
+    { "seconds": 3.4, "lines": ["How many", "orders did", "you miss", "last night?"] },
+    { "seconds": 3.2, "lines": ["We build the", "system that", "answers."], "small": "Ordering sites, reservations, POS" },
+    { "seconds": 2.8, "lines": ["You run", "the floor."], "small": "The follow-up runs itself" }
+  ],
+  "cta": { "seconds": 3.4, "lines": ["Send us", "a DM"], "small": "@SupernovadjSoulvee", "note": "Hospitality tech from Lagos, since 2019" } }

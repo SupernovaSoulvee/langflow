@@ -1,0 +1,7 @@
+{ "brand": "efr",
+  "scenes": [
+    { "seconds": 2.6, "lines": ["Every", "Freaking", "Rhythm."] },
+    { "seconds": 3.0, "lines": ["Afrobeats", "into", "amapiano", "into", "dancehall."] },
+    { "seconds": 2.6, "lines": ["No skips."], "small": "Mixed by DJ Soulvee" }
+  ],
+  "cta": { "seconds": 3.4, "lines": ["Follow for", "the next", "mix"], "small": "@SupernovadjSoulvee", "note": "Headphones on. Volume up." } }
