@@ -54,20 +54,6 @@ export const motifs = {
     };
   },
 
-  equaliser({ end }) {
-    const n = 11, w = 74, gap = 14, beat = 60 / 112 / 2;
-    const bars = Array.from({ length: n }, (_, i) => `<rect class="bar" x="${63 + i * (w + gap)}" y="40" width="${w}" height="740" fill="${i % 4 === 1 ? 'var(--second)' : 'var(--accent)'}"/>`).join('');
-    // Heights are worked out here, not at random while playing, so every render is identical.
-    const steps = Math.ceil(end / beat);
-    const h = Array.from({ length: n }, (_, i) => Array.from({ length: steps }, (_, k) => +(0.2 + 0.38 * Math.abs(Math.sin(i * 1.7 + k * 2.3)) + (k % 2 ? 0 : 0.36 * Math.abs(Math.cos(i * 0.9 + k)))).toFixed(3)));
-    return {
-      html: svg(bars),
-      js: `const H = ${JSON.stringify(h)};
-        gsap.utils.toArray('.bar').forEach((b, i) => { gsap.set(b, { scaleY: H[i][0], transformOrigin: '50% 100%' });
-          for (let k = 1; k < H[i].length; k++) tl.to(b, { scaleY: H[i][k], duration: ${beat.toFixed(4)}, ease: 'power2.out' }, (k - 1) * ${beat.toFixed(4)}); });`,
-    };
-  },
-
   replies({ s }) {
     return {
       html: `<div class="rows">${Array.from({ length: 6 }, (_, i) => `<div class="row same" style="z-index:${6 - i}"><b>Good evening, here is the price list</b></div>`).join('')}<div id="count"><strong>6</strong><span>sent for you</span></div></div>`,

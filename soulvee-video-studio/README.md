@@ -33,7 +33,19 @@ Each video is a small text file in `videos/`. Copy one, rename it and edit the l
 - `lines`: the big words. Two to four words a line reads best. The size adjusts to fit.
 - `small`: the coloured line underneath
 - `seconds`: how long that screen stays up
-- `cta`: the closing screen
+- `cta`: the closing screen. The Soulveetainment Media Consults logo is added to it for you.
+- `"show": "cover"`: shows the product cover on that screen, and `"show": "cover-close"` zooms in on it. The picture is named in `cover` and kept in `brand/`.
+
+The EFR video works differently. The words stretch to the beat at 112 BPM, so a track at that speed lands on every move.
+
+- `rows`: one word per line, filling the frame
+- `bars`: how many bars the screen lasts
+- `beat`: `four`, `clave`, `shuffle` or `bounce`
+- `ground` and `ink`: background and lettering colours
+
+## Logo and tag
+
+Every video carries the Soulveetainment Media Consults logo. Only EFR carries the @SupernovadjSoulvee tag.
 
 ## Add music or footage
 
@@ -47,7 +59,9 @@ The videos are silent until you add music. The background clip needs to be at le
 ## What each file is for
 
 - `brands.json`: the name and colours of each brand
-- `motifs.js`: the six animations
+- `motifs.js`: the animations for every brand except EFR
+- `poster.js`: the EFR lettering that moves on the beat
+- `brand/`: the logo and product covers
 - `make.js`: puts words, brand and animation together and renders the video
 - `GENERATED-FOOTAGE.md`: how to add AI-generated scenes, for Lagos Time Boyz
 

@@ -1,8 +1,8 @@
 {
-  "smc":      { "name": "Soulveetainment Media Consults", "accent": "#39F07A", "second": "#F5B82E", "motif": "inbox" },
-  "dj":       { "name": "DJ Soulvee",                     "accent": "#FF6A1F", "second": "#F5B82E", "motif": "decks" },
-  "emporium": { "name": "Soulvee's Emporium",             "accent": "#F5B82E", "second": "#9B6BFF", "motif": "zodiac" },
-  "efr":      { "name": "EFR: Every Freaking Rhythm",     "accent": "#9B6BFF", "second": "#39F07A", "motif": "equaliser" },
-  "automate": { "name": "Automate It",                    "accent": "#39F07A", "second": "#FF6A1F", "motif": "replies" },
-  "lagos":    { "name": "Lagos Time Boyz",                "accent": "#F5B82E", "second": "#FF6A1F", "motif": "danfo" }
+  "smc":      { "name": "Soulveetainment Media Consults", "ground": "#100135", "accent": "#FD6E01", "second": "#FDE101", "motif": "inbox" },
+  "dj":       { "name": "DJ Soulvee",                     "ground": "#0C0A11", "accent": "#FF6A1F", "second": "#F5B82E", "motif": "decks" },
+  "emporium": { "name": "Soulvee's Emporium",             "ground": "#0C0A11", "accent": "#F5B82E", "second": "#9B6BFF", "motif": "zodiac" },
+  "efr":      { "name": "EFR: Every Freaking Rhythm",     "motif": "poster" },
+  "automate": { "name": "Automate It",                    "ground": "#0D0324", "accent": "#F9BE2B", "second": "#7B3FF2", "motif": "replies" },
+  "lagos":    { "name": "Lagos Time Boyz",                "ground": "#0C0A11", "accent": "#F5B82E", "second": "#FF6A1F", "motif": "danfo" }
 }

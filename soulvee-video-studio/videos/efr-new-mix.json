@@ -1,7 +1,8 @@
 { "brand": "efr",
-  "scenes": [
-    { "seconds": 2.6, "lines": ["Every", "Freaking", "Rhythm."] },
-    { "seconds": 3.0, "lines": ["Afrobeats", "into", "amapiano", "into", "dancehall."] },
-    { "seconds": 2.6, "lines": ["No skips."], "small": "Mixed by DJ Soulvee" }
+  "screens": [
+    { "bars": 2, "beat": "four",    "rows": ["Every", "Freaking", "Rhythm"], "ground": "#FF5A1F", "ink": "#14100E" },
+    { "bars": 1, "beat": "clave",   "rows": ["Afro", "Beats"],               "ground": "#F5B82E", "ink": "#14100E" },
+    { "bars": 1, "beat": "shuffle", "rows": ["Ama", "Piano"],                "ground": "#0E6B3C", "ink": "#FFE9C7" },
+    { "bars": 1, "beat": "bounce",  "rows": ["Dance", "Hall"],               "ground": "#B3202A", "ink": "#FFE9C7" }
   ],
-  "cta": { "seconds": 3.4, "lines": ["Follow for", "the next", "mix"], "small": "@SupernovadjSoulvee", "note": "Headphones on. Volume up." } }
+  "end": { "bars": 1.75, "word": "EFR", "ground": "#14100E", "ink": "#FFE9C7", "small": "Follow for the next mix", "tag": "@SupernovadjSoulvee", "by": "Soulveetainment Media Consults" } }

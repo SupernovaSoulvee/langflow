@@ -1,7 +1,8 @@
-{ "brand": "automate",
+{ "brand": "automate", "cover": "automate-it-cover.jpg",
   "scenes": [
     { "seconds": 3.4, "lines": ["Still typing", "the same", "reply?"] },
-    { "seconds": 3.0, "lines": ["Write it", "once."], "small": "Let the system send it" },
-    { "seconds": 2.8, "lines": ["Automate It"], "small": "The automation guide by Soulvee" }
+    { "seconds": 2.8, "lines": ["Write it", "once."], "small": "Let the system send it" },
+    { "seconds": 3.0, "lines": ["Seven", "automations"], "small": "Step by step, with WhatsApp and Google Sheets", "show": "cover" },
+    { "seconds": 2.6, "lines": ["Start with", "one today."], "small": "The 30-day plan is inside", "show": "cover-close" }
   ],
-  "cta": { "seconds": 3.6, "lines": ["Get it", "on Selar"], "small": "selar.com/9s2a350800", "note": "Download the PDF" } }
+  "cta": { "seconds": 3.8, "lines": ["Get it", "on Selar"], "small": "selar.com/9s2a350800" } }

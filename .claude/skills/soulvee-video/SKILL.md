@@ -11,6 +11,9 @@ The studio is in `soulvee-video-studio/`. Read its README.md first.
 2. Write `videos/<brand>-<topic>.json`, copying the shape of an existing one. Three screens and a closing screen, 11 to 15 seconds.
    - The first screen is also the cover: a question or a plain statement the viewer recognises.
    - One idea per screen, 2 to 4 words a line, one action on the closing screen.
+   - Only EFR shows the @SupernovadjSoulvee tag. Every other video closes on the Soulveetainment Media Consults logo, with no personal tag.
+   - Keep that logo on a light background. Its purple lettering disappears on dark.
+   - EFR uses `screens` and `end` in place of `scenes` and `cta`. Copy `efr-new-mix.json`.
    - Voice: confident, practical, culturally fluent. Never corporate, never hype without substance.
    - Use only facts the user gave you. Do not invent results, client names, prices, dates or offers. This repository is public, so keep private business details out of it.
 3. Run `npm install` in the studio if `node_modules` is missing. In a cloud session, set `HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium`.
