@@ -40,7 +40,7 @@ const sceneCss = `#bg{position:absolute;inset:0;width:1080px;height:1920px;objec
 .small{margin-top:26px;color:var(--accent)}
 #flood{position:absolute;inset:0;background:#FFF8EF}
 /* The logo has dark purple lettering, so the closing screen is always light. */
-#sign{position:absolute;left:0;top:800px;width:1080px;text-align:center;color:var(--ink)}#sign img{display:block;margin:0 auto}#sign p{margin-top:44px;font-size:60px;line-height:1;letter-spacing:-.02em}
+#sign{position:absolute;left:0;top:800px;width:1080px;text-align:center;color:var(--ink)}#sign img{display:block;margin:0 auto}#sign p{margin-top:44px;font-size:54px;line-height:1;letter-spacing:-.02em}
 #cover{position:absolute;left:0;top:0;width:1080px;height:1180px;overflow:hidden}#coverimg{position:absolute;left:160px;top:90px;width:760px;transform-origin:50% 0;border-radius:6px}
 .under{top:1230px}
 .cta{top:290px;color:var(--ink)}
