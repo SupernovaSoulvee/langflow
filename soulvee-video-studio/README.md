@@ -33,7 +33,7 @@ Each video is a small text file in `videos/`. Copy one, rename it and edit the l
 - `lines`: the big words. Two to four words a line reads best. The size adjusts to fit.
 - `small`: the coloured line underneath
 - `seconds`: how long that screen stays up
-- `cta`: the closing screen. The Soulveetainment Media Consults logo is added to it for you.
+- `cta`: the closing screen. The Soulveetainment Media Consults logo and WhatsApp number are added to it for you. The number is kept in `brands.json`.
 - `"show": "cover"`: shows the product cover on that screen, and `"show": "cover-close"` zooms in on it. The picture is named in `cover` and kept in `brand/`.
 
 The EFR video works differently. The words stretch to the beat at 112 BPM, so a track at that speed lands on every move.

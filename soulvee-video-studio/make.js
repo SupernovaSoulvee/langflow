@@ -40,7 +40,7 @@ const sceneCss = `#bg{position:absolute;inset:0;width:1080px;height:1920px;objec
 .small{margin-top:26px;color:var(--accent)}
 #flood{position:absolute;inset:0;background:#FFF8EF}
 /* The logo has dark purple lettering, so the closing screen is always light. */
-#sign{position:absolute;left:70px;top:850px;width:940px}#sign img{display:block}
+#sign{position:absolute;left:0;top:800px;width:1080px;text-align:center;color:var(--ink)}#sign img{display:block;margin:0 auto}#sign p{margin-top:44px;font-size:60px;line-height:1;letter-spacing:-.02em}
 #cover{position:absolute;left:0;top:0;width:1080px;height:1180px;overflow:hidden}#coverimg{position:absolute;left:160px;top:90px;width:760px;transform-origin:50% 0;border-radius:6px}
 .under{top:1230px}
 .cta{top:290px;color:var(--ink)}
@@ -137,7 +137,7 @@ function build(name) {
 ${coverAt >= 0 ? `<div id="cover" class="clip" data-start="${s[coverAt]}" data-duration="${+(ctaAt + 0.3 - s[coverAt]).toFixed(2)}" data-track-index="4"><img id="coverimg" src="${video.cover}" alt=""></div>` : ''}
 <div id="flood" class="clip" data-start="${ctaAt}" data-duration="${scenes.at(-1).seconds}" data-track-index="2"></div>
 ${words}
-<div id="sign" class="clip" data-start="${ctaAt}" data-duration="${scenes.at(-1).seconds}" data-track-index="5"><img src="smc-logo.webp" alt="Soulveetainment Media Consults" width="940"></div>
+<div id="sign" class="clip" data-start="${ctaAt}" data-duration="${scenes.at(-1).seconds}" data-track-index="5"><img src="smc-logo.webp" alt="Soulveetainment Media Consults" width="860"><p>WhatsApp ${esc(brands.closing.whatsapp)}</p></div>
 ${audio(end)}`;
   const js = `${JSON.stringify(s)}.forEach((t, i) => {
   // The opening words are already in place on frame 0, so the cover image is never blank.
@@ -147,6 +147,7 @@ ${audio(end)}`;
 });
 tl.fromTo('#flood', { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: .28, ease: 'power3.out' }, ${ctaAt});
 tl.set('#strip', { autoAlpha: 0 }, ${coverAt >= 0 ? s[coverAt] : `${ctaAt} + .3`});
+tl.from('#sign p', { autoAlpha: 0, y: 30, duration: .35, ease: 'power3.out' }, ${ctaAt} + .7);
 tl.from('#sign img', { scale: .82, autoAlpha: 0, duration: .7, ease: 'power3.out' }, ${ctaAt} + .25);
 ${coverAt >= 0 ? `tl.set('#name', { autoAlpha: 0 }, ${s[coverAt]});
 tl.from('#coverimg', { y: 1200, rotation: 5, duration: .6, ease: 'power3.out' }, ${s[coverAt]});` : ''}

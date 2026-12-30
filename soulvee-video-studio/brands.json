@@ -1,4 +1,5 @@
 {
+  "closing": { "whatsapp": "0806 976 9446" },
   "smc":      { "name": "Soulveetainment Media Consults", "ground": "#100135", "accent": "#FD6E01", "second": "#FDE101", "motif": "inbox" },
   "dj":       { "name": "DJ Soulvee",                     "ground": "#0C0A11", "accent": "#FF6A1F", "second": "#F5B82E", "motif": "decks" },
   "emporium": { "name": "Soulvee's Emporium",             "ground": "#0C0A11", "accent": "#F5B82E", "second": "#9B6BFF", "motif": "zodiac" },
