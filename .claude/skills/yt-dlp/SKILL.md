@@ -49,11 +49,11 @@ Audio as MP3, in its own folder: `-x` deletes its source video, including one sa
 yt-dlp --no-playlist -x --audio-format mp3 --audio-quality 0 -P downloads/audio "URL"
 ```
 
-Subtitles only, including automatic captions:
+Subtitles only, including automatic captions (avoid `en.*`: it also requests many translated tracks, and YouTube answers 429):
 
 ```bash
 yt-dlp --no-playlist --skip-download --write-subs --write-auto-subs \
-  --sub-langs "en.*" --convert-subs srt -P downloads "URL"
+  --sub-langs "en,en-orig" --convert-subs srt -P downloads "URL"
 ```
 
 One section (`--force-keyframes-at-cuts` is accurate but slower, as it re-encodes):
