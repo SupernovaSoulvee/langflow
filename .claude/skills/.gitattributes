@@ -1,0 +1,4 @@
+# Keep vendored skill files byte-identical: the root "* text" rule would
+# apply line-ending conversion to binary assets and corrupt them.
+*.mp3 -text
+*.woff2 -text
